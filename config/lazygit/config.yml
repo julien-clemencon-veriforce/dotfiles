@@ -15,3 +15,5 @@ git:
       command: delta --{{colorScheme}} --paging=never --features="-navigate -side-by-side" --line-numbers --hyperlinks --hyperlinks-file-link-format="lazygit-edit://{path}:{line}"
 os:
   editPreset: "nvim"
+# Return to lazygit straight away when a subprocess such as nvim exits
+promptToReturnFromSubprocess: false
