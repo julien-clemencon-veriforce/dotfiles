@@ -51,6 +51,7 @@ source ~/.config/zsh/aws.zsh
 "~/.config/starship.toml" = { source = "config/starship.toml" }
 "~/.config/gh/config.yml" = { source = "config/gh/config.yml" }
 "~/.config/herdr/config.toml" = { source = "config/herdr/config.toml" }
+"~/Library/Application Support/lazygit/config.yml" = { source = "config/lazygit/config.yml" }
 
 [bootstrap.macos.dock]
 autohide = true

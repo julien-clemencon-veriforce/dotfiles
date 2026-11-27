@@ -1,0 +1,17 @@
+gui:
+  language: "en"
+  # Narrower side panels leave more room for the side-by-side diff
+  sidePanelWidth: 0.25
+  theme:
+    selectedLineBgColor:
+      - '#D3D3D3'
+git:
+  # Cycle between renderers with `|`. Delta also reads [delta] from the git config,
+  # so --features turns off settings meant for the CLI pager.
+  diffRenderers:
+    - name: delta side-by-side
+      command: delta --{{colorScheme}} --paging=never --features=-navigate --side-by-side --line-numbers --hyperlinks --hyperlinks-file-link-format="lazygit-edit://{path}:{line}"
+    - name: delta
+      command: delta --{{colorScheme}} --paging=never --features="-navigate -side-by-side" --line-numbers --hyperlinks --hyperlinks-file-link-format="lazygit-edit://{path}:{line}"
+os:
+  editPreset: "nvim"

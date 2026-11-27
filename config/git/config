@@ -4,6 +4,17 @@
 [core]
 	# Treats file paths as case-insensitive
 	ignorecase = true
+	# Renders diff, show, log -p, etc. through delta
+	pager = delta
+[interactive]
+	# Colors `git add -p` hunks with delta (keeps the line layout git expects)
+	diffFilter = delta --color-only
+[delta]
+	# Jumps between files with n/N in the pager
+	navigate = true
+	line-numbers = true
+	# Side-by-side when the terminal is at least 160 columns wide, unified otherwise
+	side-by-side = 160
 [filter "lfs"]
 	# Git Large File Storage configuration for handling large files
 	clean = git-lfs clean -- %f
