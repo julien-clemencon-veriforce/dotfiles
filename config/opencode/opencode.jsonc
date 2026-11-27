@@ -6,12 +6,8 @@
   ],
   "permission": {
     "bash": {
-      "git add*": "deny",
-      "git commit*": "deny",
       "git push*": "deny",
-      "git stash*": "deny",
       "git reset*": "deny",
-      "git checkout*": "deny",
       "git restore*": "deny",
       "git rebase*": "deny",
       "git merge*": "deny",
