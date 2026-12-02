@@ -61,9 +61,8 @@ show_recents = false
 apps = [
   "/Applications/Ghostty.app",
   "/Applications/Firefox.app",
-  "/Applications/Google Chrome.app",
-  "/Applications/Microsoft Outlook.app",
   "/Applications/Microsoft Teams.app",
+  "/Applications/Microsoft Outlook.app",
 ]
 
 [bootstrap.macos.finder]
