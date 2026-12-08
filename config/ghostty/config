@@ -7,10 +7,7 @@ window-height = 44
 window-padding-x = 0
 window-padding-y = 0
 
-#font-family = "Iosevka Nerd Font"
-#font-family = "JetBrainsMono Nerd Font"
 font-family = "IntoneMono Nerd Font Mono"
-#font-family = "AtkynsonMono Nerd Font Mono"
 adjust-cell-height = 20%
 theme = lupine
 mouse-hide-while-typing = true

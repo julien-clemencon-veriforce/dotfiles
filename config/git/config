@@ -56,8 +56,7 @@
 	# Uses the more advanced histogram diff algorithm for better code movement detection
 	algorithm = histogram
 [push]
-	# Simplifies pushing by automatically setting up remote tracking and including tags
-	default = simple
+	# Automatically sets up remote tracking and pushes tags
 	autoSetupRemote = true
 	followTags = true
 [fetch]

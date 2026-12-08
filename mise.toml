@@ -3,6 +3,7 @@ adopt = true
 
 [bootstrap.packages]
 "brew:coreutils" = "latest"
+"brew:git-lfs" = "latest"
 "brew:watch" = "latest"
 "brew:wget" = "latest"
 
@@ -10,9 +11,7 @@ adopt = true
 "brew-cask:camunda-modeler" = "latest"
 "brew-cask:cloudflare-warp" = "latest"
 "brew-cask:firefox" = "latest"
-"brew-cask:font-atkynson-mono-nerd-font" = "latest"
 "brew-cask:font-intone-mono-nerd-font" = "latest"
-"brew-cask:font-jetbrains-mono-nerd-font" = "latest"
 "brew-cask:ghostty" = "latest"
 "brew-cask:imageoptim" = "latest"
 "brew-cask:monitorcontrol" = "latest"
@@ -36,8 +35,6 @@ source ~/.config/zsh/starship.zsh
 source ~/.config/zsh/zoxide.zsh
 source ~/.config/zsh/atuin.zsh
 source ~/.config/zsh/go.zsh
-source ~/.config/zsh/android.zsh
-source ~/.config/zsh/ruby.zsh
 source ~/.config/zsh/aws.zsh
 source ~/.config/zsh/herdr.zsh
 ''' }

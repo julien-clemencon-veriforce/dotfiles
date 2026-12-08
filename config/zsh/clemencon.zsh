@@ -15,20 +15,15 @@ alias ask="opencode mini --model github-copilot/gpt-6-luna#medium"
 alias lgit="lazygit"
 alias ldock="lazydocker"
 alias vim="nvim"
-alias phpstorm="open -a 'PhpStorm.app' --args nosplash dontReopenProjects ."
-alias webstorm="open -a 'WebStorm.app' --args nosplash dontReopenProjects ."
 
 # Open project directories.
 alias cdd="cd ~/Developer/"
 alias cdb="cd ~/Developer/main-repository/ova-generic-ba/"
 alias cdh="cd ~/Developer/ova-jci/"
-alias cdk="cd ~/Developer/katas"
 alias cdm="cd ~/Developer/main-repository/"
 alias cdn="cd ~/Developer/notes/"
 alias cdt="cd ~/Developer/main-repository/be-approved/"
-alias cdcf="cd ~/Developer/onyx-one-core-frontend/"
 alias cdcb="cd ~/Developer/onyx-one-core-backend/"
-alias cdce="cd ~/Developer/onyx-one-core-e2e/"
 
 # Open projects in Vim.
 alias vimb="cd ~/Developer/main-repository/ova-generic-ba/ && nvim"
@@ -36,7 +31,6 @@ alias vimh="cd ~/Developer/ova-jci/ && nvim"
 alias vimm="cd ~/Developer/main-repository/ && nvim"
 alias vimn="cd ~/Developer/notes/ && nvim"
 alias vimt="cd ~/Developer/main-repository/be-approved/ && nvim"
-alias vimcf="cd ~/Developer/onyx-one-core-frontend/ && nvim"
 alias vimcb="cd ~/Developer/onyx-one-core-backend/ && nvim"
 
 # Execute commands inside containers.
@@ -52,7 +46,6 @@ alias dockerdestroy='docker stop $(docker ps -aq) && docker rm -f $(docker ps -a
 alias awslocal="aws --endpoint-url=http://localhost:4566 --region eu-central-1"
 
 # Network.
-alias cleardns="dscacheutil -flushcache"
 alias myip="curl https://ifconfig.me"
 
 # Everything Vim

@@ -1,4 +1,7 @@
 *.rayconfig
 config/opencode/node_modules/
+config/opencode/package.json
+config/opencode/package-lock.json
+config/opencode/bun.lock
 config/opencode/service.json
 config/nvim/lazy-lock.json

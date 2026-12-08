@@ -14,7 +14,7 @@ Targets macOS on Apple Silicon (Homebrew in `/opt/homebrew`).
 
 - [Homebrew](https://brew.sh) formulae and casks (packages: `[bootstrap.packages]` in [mise.toml](./mise.toml))
 - [mise](https://mise.jdx.dev) global CLI tools (packages: `[tools]` in [config/mise/config.toml](./config/mise/config.toml)), such as `gh`, `neovim`, `ripgrep`, `fzf`, `bat`, `eza`, `lazygit` and `starship`
-- Terminal: [Ghostty](https://ghostty.org) with JetBrains Mono Nerd Font, [Starship](https://starship.rs) prompt, [zoxide](https://github.com/ajeetdsouza/zoxide) and [atuin](https://atuin.sh)
+- Terminal: [Ghostty](https://ghostty.org) with IntoneMono Nerd Font, [Starship](https://starship.rs) prompt, [zoxide](https://github.com/ajeetdsouza/zoxide) and [atuin](https://atuin.sh)
 - Editor: Neovim with [LazyVim](https://www.lazyvim.org) (`EDITOR`, `VISUAL` and the `vim` alias)
 
 ## Layout
@@ -27,6 +27,14 @@ Targets macOS on Apple Silicon (Homebrew in `/opt/homebrew`).
 | [config/git/](./config/git) | Global git config (`config`) and global ignore (`ignore`), linked to `~/.config/git` |
 | [config/zsh/](./config/zsh) | Shell config split per tool, plus `clemencon.zsh` for personal aliases, linked to `~/.config/zsh` (see [Shell](#shell)) |
 | [config/nvim/](./config/nvim) | [LazyVim starter](https://github.com/LazyVim/starter) plus overrides in `lua/plugins/` and extras in `lazyvim.json`, linked to `~/.config/nvim` (see [Neovim](#neovim)) |
+| [config/opencode/](./config/opencode) | Global [OpenCode](https://opencode.ai) config: server settings and permissions (`opencode.jsonc`), terminal settings (`cli.json`), plugins, skills and themes, linked to `~/.config/opencode` |
+| [config/ghostty/](./config/ghostty) | Ghostty config and themes, linked to `~/.config/ghostty` |
+| [config/herdr/](./config/herdr) | [herdr](https://herdr.dev) config; only `config.toml` is linked to `~/.config/herdr/config.toml` |
+| [config/lazygit/](./config/lazygit) | lazygit config, linked to `~/Library/Application Support/lazygit/config.yml` |
+| [config/colima/](./config/colima) | [Colima](https://github.com/abiosoft/colima) template for new instances, linked to `~/.colima/_templates/default.yaml` |
+| [config/gh/](./config/gh) | GitHub CLI config; only `config.yml` is linked to `~/.config/gh/config.yml` |
+| [config/starship.toml](./config/starship.toml) | Starship prompt, linked to `~/.config/starship.toml` |
+| [config/uhk/](./config/uhk) | [UHK](https://ultimatehackingkeyboard.com) keyboard configuration exported from UHK Agent (not linked; import it in UHK Agent) |
 
 ## Installation
 
