@@ -1,0 +1,25 @@
+# Lupine (https://github.com/bjarneo/omarchy-lupine-theme), lupine.nvim palette
+# with pure black/white text, background, and ANSI 0/15 for maximum contrast
+background = #ffffff
+foreground = #000000
+cursor-color = #000000
+cursor-text = #ffffff
+selection-background = #c8d4ff
+selection-foreground = #000000
+
+palette = 0=#000000
+palette = 1=#c900c4
+palette = 2=#0a8fb8
+palette = 3=#026fde
+palette = 4=#3264eb
+palette = 5=#8a4ad7
+palette = 6=#0c67de
+palette = 7=#6e6e6e
+palette = 8=#9a9a9a
+palette = 9=#f930fb
+palette = 10=#2bb3d9
+palette = 11=#358fff
+palette = 12=#5482ff
+palette = 13=#b363ff
+palette = 14=#3986ff
+palette = 15=#ffffff

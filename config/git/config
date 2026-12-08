@@ -15,6 +15,11 @@
 	line-numbers = true
 	# Side-by-side when the terminal is at least 160 columns wide, unified otherwise
 	side-by-side = 160
+	# Lupine green/red blended into the white background
+	plus-style = syntax "#c2e3ed"
+	minus-style = syntax "#f2bff0"
+	plus-emph-style = syntax "#9dd2e3"
+	minus-emph-style = syntax "#e999e7"
 [filter "lfs"]
 	# Git Large File Storage configuration for handling large files
 	clean = git-lfs clean -- %f

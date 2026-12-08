@@ -39,6 +39,7 @@ source ~/.config/zsh/go.zsh
 source ~/.config/zsh/android.zsh
 source ~/.config/zsh/ruby.zsh
 source ~/.config/zsh/aws.zsh
+source ~/.config/zsh/herdr.zsh
 ''' }
 "~/.config/mise" = { source = "config/mise" }
 "~/.config/nvim" = { source = "config/nvim" }
@@ -79,6 +80,8 @@ three_finger_drag = true
 
 [bootstrap.macos.defaults]
 "com.apple.screencapture" = { type = "png", "disable-shadow" = true }
+# ctrl+cmd+drag anywhere in a window to move it (Ghostty has no titlebar)
+NSGlobalDomain = { NSWindowShouldDragOnGesture = true }
 
 [bootstrap.hooks]
 post-defaults = "killall Dock Finder SystemUIServer || true"

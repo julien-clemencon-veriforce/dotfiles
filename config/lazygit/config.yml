@@ -2,9 +2,34 @@ gui:
   language: "en"
   # Narrower side panels leave more room for the side-by-side diff
   sidePanelWidth: 0.25
+  # Lupine palette
   theme:
+    activeBorderColor:
+      - '#3264eb'
+      - bold
+    inactiveBorderColor:
+      - '#9a9a9a'
+    searchingActiveBorderColor:
+      - '#c900c4'
+      - bold
+    optionsTextColor:
+      - '#3264eb'
     selectedLineBgColor:
-      - '#D3D3D3'
+      - '#c8d4ff'
+    inactiveViewSelectedLineBgColor:
+      - '#ececec'
+    cherryPickedCommitFgColor:
+      - '#3264eb'
+    cherryPickedCommitBgColor:
+      - '#c8d4ff'
+    markedBaseCommitFgColor:
+      - '#3264eb'
+    markedBaseCommitBgColor:
+      - '#e8e8e8'
+    unstagedChangesColor:
+      - '#c900c4'
+    defaultFgColor:
+      - '#000000'
 git:
   # Cycle between renderers with `|`. Delta also reads [delta] from the git config,
   # so --features turns off settings meant for the CLI pager.

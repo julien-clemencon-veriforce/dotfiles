@@ -1,0 +1,222 @@
+{
+  "$schema": "https://opencode.ai/theme.json",
+  "base": {
+    "categorical": ["blue", "purple", "green", "orange", "red"],
+    "text": {
+      "base": "$hue.neutral.100",
+      "muted": "$hue.neutral.400",
+      "action": {
+        "primary": {
+          "base": "$text.base",
+          "$disabled": "$hue.neutral.500",
+          "$focused": "$hue.neutral.900",
+          "$selected": "$hue.interactive.200"
+        },
+        "secondary": {
+          "base": "$text.muted",
+          "$hovered": "$text.base",
+          "$focused": "$hue.interactive.200"
+        },
+        "destructive": {
+          "base": "$hue.neutral.900",
+          "$disabled": "$hue.neutral.500"
+        }
+      },
+      "formfield": {
+        "base": "$text.base",
+        "$hovered": "$hue.interactive.200",
+        "$focused": "$hue.interactive.200",
+        "$pressed": "$hue.interactive.200",
+        "$disabled": "$hue.neutral.500",
+        "$selected": "$hue.interactive.200"
+      },
+      "feedback": {
+        "error": { "base": "$hue.red.200" },
+        "warning": { "base": "$hue.yellow.200" },
+        "success": { "base": "$hue.green.200" },
+        "info": { "base": "$hue.blue.200" }
+      }
+    },
+    "background": {
+      "base": "$hue.neutral.900",
+      "raised": {
+        "base": "$hue.neutral.800",
+        "high": "$hue.neutral.700",
+        "max": "$hue.neutral.600"
+      },
+      "action": {
+        "primary": {
+          "base": "transparent",
+          "$hovered": "$hue.neutral.700",
+          "$focused": "$hue.interactive.200",
+          "$selected": "transparent"
+        },
+        "secondary": { "base": "transparent" },
+        "destructive": { "base": "$hue.red.200" }
+      },
+      "formfield": { "base": "$background.base" },
+      "feedback": {
+        "error": { "base": "$background.base" },
+        "warning": { "base": "$background.base" },
+        "success": { "base": "$background.base" },
+        "info": { "base": "$background.base" }
+      }
+    },
+    "border": { "base": "#d0d0d0" },
+    "scrollbar": { "base": "$hue.neutral.500" },
+    "diff": {
+      "text": {
+        "added": "$hue.green.100",
+        "removed": "$hue.red.100",
+        "context": "$hue.neutral.400",
+        "hunkHeader": "$hue.blue.200"
+      },
+      "background": {
+        "added": "#c2e3ed",
+        "removed": "#f2bff0",
+        "context": "$hue.neutral.800"
+      },
+      "highlight": {
+        "added": "$hue.green.200",
+        "removed": "$hue.red.200"
+      },
+      "lineNumber": {
+        "text": "$hue.neutral.400",
+        "background": {
+          "added": "#b6ddea",
+          "removed": "#efb3ed"
+        }
+      }
+    },
+    "syntax": {
+      "comment": "$hue.neutral.500",
+      "keyword": "$hue.purple.200",
+      "function": "$hue.blue.200",
+      "variable": "$hue.cyan.200",
+      "string": "$hue.green.200",
+      "number": "$hue.orange.200",
+      "type": "$hue.yellow.200",
+      "operator": "$hue.neutral.100",
+      "punctuation": "$hue.neutral.100"
+    },
+    "markdown": {
+      "text": "$hue.neutral.100",
+      "heading": "$hue.purple.200",
+      "link": "$hue.blue.200",
+      "linkText": "$hue.cyan.200",
+      "code": "$hue.green.200",
+      "blockQuote": "$hue.neutral.400",
+      "emphasis": "$hue.purple.200",
+      "strong": "$hue.orange.200",
+      "horizontalRule": "$hue.neutral.500",
+      "listItem": "$hue.blue.200",
+      "listEnumeration": "$hue.cyan.200",
+      "image": "$hue.blue.200",
+      "imageText": "$hue.cyan.200",
+      "codeBlock": "$hue.neutral.100"
+    },
+    "@dialog": {
+      "background": {
+        "base": "$background.raised.base",
+        "action": {
+          "primary": { "$hovered": "$background.raised.high" }
+        }
+      }
+    }
+  },
+  "light": {
+    "hue": {
+      "gray": {
+        "100": "#000000",
+        "200": "#212121",
+        "300": "#2f2f2f",
+        "400": "#6e6e6e",
+        "500": "#9a9a9a",
+        "600": "#e8e8e8",
+        "700": "#f0f0f0",
+        "800": "#fafafa",
+        "900": "#ffffff"
+      },
+      "red": {
+        "100": "#970093",
+        "200": "#c900c4",
+        "300": "#d126cd",
+        "400": "#d94dd6",
+        "500": "#e173df",
+        "600": "#e999e7",
+        "700": "#f0b8ee",
+        "800": "#f6d6f6",
+        "900": "#fcf0fb"
+      },
+      "orange": {
+        "100": "#9d1d9a",
+        "200": "#d126cd",
+        "300": "#d847d5",
+        "400": "#df67dc",
+        "500": "#e688e4",
+        "600": "#eda8eb",
+        "700": "#f2c2f1",
+        "800": "#f8dcf7",
+        "900": "#fcf2fc"
+      },
+      "yellow": {
+        "100": "#0253a7",
+        "200": "#026fde",
+        "300": "#2885e3",
+        "400": "#4e9ae8",
+        "500": "#74b0ed",
+        "600": "#9ac5f2",
+        "700": "#b8d7f6",
+        "800": "#d7e8fa",
+        "900": "#f0f6fd"
+      },
+      "green": {
+        "100": "#086b8a",
+        "200": "#0a8fb8",
+        "300": "#2fa0c3",
+        "400": "#54b1cd",
+        "500": "#78c1d8",
+        "600": "#9dd2e3",
+        "700": "#bae0eb",
+        "800": "#d8edf4",
+        "900": "#f0f8fb"
+      },
+      "cyan": {
+        "100": "#094da7",
+        "200": "#0c67de",
+        "300": "#307ee3",
+        "400": "#5595e8",
+        "500": "#79abed",
+        "600": "#9ec2f2",
+        "700": "#bbd4f6",
+        "800": "#d8e7fa",
+        "900": "#f0f6fd"
+      },
+      "blue": {
+        "100": "#264bb0",
+        "200": "#3264eb",
+        "300": "#517bee",
+        "400": "#7093f1",
+        "500": "#8eaaf4",
+        "600": "#adc1f7",
+        "700": "#c6d4f9",
+        "800": "#dee6fc",
+        "900": "#f3f6fe"
+      },
+      "purple": {
+        "100": "#6838a1",
+        "200": "#8a4ad7",
+        "300": "#9c65dd",
+        "400": "#ad80e3",
+        "500": "#bf9be9",
+        "600": "#d0b7ef",
+        "700": "#deccf4",
+        "800": "#ece2f9",
+        "900": "#f8f4fd"
+      },
+      "accent": "$hue.blue",
+      "interactive": "$hue.blue",
+      "neutral": "$hue.gray"
+    }
+  }
+}
