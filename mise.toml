@@ -14,10 +14,7 @@ adopt = true
 "brew-cask:font-intone-mono-nerd-font" = "latest"
 "brew-cask:font-jetbrains-mono-nerd-font" = "latest"
 "brew-cask:ghostty" = "latest"
-"brew-cask:google-chrome" = "latest"
 "brew-cask:imageoptim" = "latest"
-"brew-cask:microsoft-outlook" = "latest"
-"brew-cask:microsoft-teams" = "latest"
 "brew-cask:monitorcontrol" = "latest"
 "brew-cask:raycast" = "latest"
 "brew-cask:studio-3t-community" = "latest"
@@ -65,8 +62,6 @@ show_recents = false
 apps = [
   "/Applications/Ghostty.app",
   "/Applications/Firefox.app",
-  "/Applications/Microsoft Teams.app",
-  "/Applications/Microsoft Outlook.app",
 ]
 
 [bootstrap.macos.finder]
