@@ -10,8 +10,6 @@
       "git reset*": "deny",
       "git restore*": "deny",
       "git rebase*": "deny",
-      "git merge*": "deny",
-      "git cherry-pick*": "deny",
       "git tag*": "deny"
     }
   }
