@@ -13,7 +13,7 @@ panel_bg = "reset"
 # Lupine blue, with white active-tab text for contrast on it
 accent = "#3264eb"
 surface_dim = "#ffffff"
-# Unselected named tabs and the hostname default to ANSI bright white, invisible on white
+# Unselected named tabs and status entries default to ANSI bright white, invisible on white
 overlay1 = "#6e6e6e"
 # Sidebar rows use Lupine's light-blue selection, like nvim's menus
 active_row_bg = "#c8d4ff"
@@ -95,8 +95,9 @@ prompt_new_tab_name = false
 # set -g mouse on
 mouse_capture = true
 
-# status-right had the zoom flag followed by #h
-tab_bar_right = [{ type = "zoom" }, { type = "hostname" }]
+# Show the zoom flag followed by the full date and current time (24-hour clock).
+# Datetime values are trimmed; a literal text entry preserves right-hand padding.
+tab_bar_right = [{ type = "zoom" }, { type = "datetime", format = "%A %d/%m/%Y %H:%M" }, { type = "text", text = " " }]
 
 # set -g set-titles on / set -g set-titles-string '#h:#W', where tmux's #W was
 # the basename of the pane cwd. This is what Hyprland shows in the group bar,
