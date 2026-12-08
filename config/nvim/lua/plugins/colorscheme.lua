@@ -14,7 +14,13 @@ return {
         hl.Normal = { fg = "#000000" }
         hl.NormalNC = { fg = "#000000" }
         hl.EndOfBuffer = { fg = "#ffffff" }
-        hl.CursorLine = { bg = c.darker_bg }
+        hl.CursorLine = { bg = "#f8f8f8" }
+        hl.LspInlayHint = { fg = "#aaaaaa", bg = "NONE" }
+
+        -- Transparent bufferline groups inherit the underlying tabline background.
+        for _, name in ipairs({ "TabLine", "TabLineFill", "TabLineSel" }) do
+          hl[name].bg = "NONE"
+        end
 
         -- Menus (completion, which-key, noice cmdline) share the statusline grey, so lighten them by name
         for _, prefix in ipairs({ "Pmenu", "BlinkCmp", "Noice", "WhichKey", "Telescope" }) do
