@@ -48,8 +48,6 @@ source ~/.config/zsh/herdr.zsh
 "~/.config/herdr/config.toml" = { source = "config/herdr/config.toml" }
 "~/.colima/_templates/default.yaml" = { source = "config/colima/default.yaml" }
 # Expose mise's compose and buildx as docker CLI plugins; `latest` follows upgrades.
-"~/.docker/cli-plugins/docker-compose" = { source = "~/.local/share/mise/installs/docker-compose/latest/docker-compose" }
-"~/.docker/cli-plugins/docker-buildx" = { source = "~/.local/share/mise/installs/aqua-docker-buildx/latest/docker-cli-plugin-docker-buildx" }
 "~/Library/Application Support/lazygit/config.yml" = { source = "config/lazygit/config.yml" }
 
 [bootstrap.macos.dock]
@@ -79,6 +77,20 @@ three_finger_drag = true
 "com.apple.screencapture" = { type = "png", "disable-shadow" = true }
 # ctrl+cmd+drag anywhere in a window to move it (Ghostty has no titlebar)
 NSGlobalDomain = { NSWindowShouldDragOnGesture = true }
+
+# Free ctrl+space for herdr's prefix (Select the previous input source).
+[[bootstrap.macos.defaults_entries]]
+domain = "com.apple.symbolichotkeys"
+key = "AppleSymbolicHotKeys"
+path = ["60", "enabled"]
+value = false
+
+# Also disable ctrl+alt+space (Select next source in Input menu).
+[[bootstrap.macos.defaults_entries]]
+domain = "com.apple.symbolichotkeys"
+key = "AppleSymbolicHotKeys"
+path = ["61", "enabled"]
+value = false
 
 [bootstrap.hooks]
 post-defaults = "killall Dock Finder SystemUIServer || true"
