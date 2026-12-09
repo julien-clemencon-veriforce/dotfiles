@@ -47,6 +47,7 @@ source ~/.config/zsh/herdr.zsh
 "~/.config/starship.toml" = { source = "config/starship.toml" }
 "~/.config/gh/config.yml" = { source = "config/gh/config.yml" }
 "~/.config/herdr/config.toml" = { source = "config/herdr/config.toml" }
+"~/Library/Application Support/voxtype/config.toml" = { source = "config/voxtype/config.toml" }
 "~/.colima/_templates/default.yaml" = { source = "config/colima/default.yaml" }
 # Expose mise's compose and buildx as docker CLI plugins; `latest` follows upgrades.
 "~/Library/Application Support/lazygit/config.yml" = { source = "config/lazygit/config.yml" }
