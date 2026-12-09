@@ -56,7 +56,7 @@ curl -fsSL https://mise.run | sh
 1. Clone this repo:
 
 ```sh
-git clone <this-repo> ~/Developer/dotfiles
+git clone git@github.com:julien-clemencon-veriforce/dotfiles.git ~/Developer/dotfiles
 ```
 
 1. Trust the config, preview the changes, then apply them:
