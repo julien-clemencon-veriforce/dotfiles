@@ -15,6 +15,7 @@ adopt = true
 "brew-cask:ghostty" = "latest"
 "brew-cask:imageoptim" = "latest"
 "brew-cask:monitorcontrol" = "latest"
+"brew-cask:peteonrails/voxtype/voxtype" = "latest"
 "brew-cask:raycast" = "latest"
 "brew-cask:studio-3t-community" = "latest"
 "brew-cask:tableplus" = "latest"
