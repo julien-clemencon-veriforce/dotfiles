@@ -1,5 +1,5 @@
 # Utilities
-alias ls="eza -lh"
+alias ls="eza -lh --no-user"
 alias utc="date -u"
 alias speed="networkQuality"
 alias cakelog="tail -F app/tmp/logs/error.log | bat --paging=never --style=plain --language=log"
