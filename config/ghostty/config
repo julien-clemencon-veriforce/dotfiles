@@ -12,3 +12,6 @@ adjust-cell-height = 20%
 theme = lupine
 mouse-hide-while-typing = true
 macos-option-as-alt = left
+
+# Start herdr in the first window; later windows/tabs get a plain shell
+initial-command = /bin/zsh -lic herdr
