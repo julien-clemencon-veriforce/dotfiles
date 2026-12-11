@@ -10,7 +10,6 @@ adopt = true
 "brew-cask:appcleaner" = "latest"
 "brew-cask:camunda-modeler" = "latest"
 "brew-cask:cloudflare-warp" = "latest"
-"brew-cask:firefox" = "latest"
 "brew-cask:font-intone-mono-nerd-font" = "latest"
 "brew-cask:ghostty" = "latest"
 "brew-cask:imageoptim" = "latest"
@@ -57,7 +56,6 @@ tilesize = 52
 show_recents = false
 apps = [
   "/Applications/Ghostty.app",
-  "/Applications/Firefox.app",
 ]
 
 [bootstrap.macos.finder]
