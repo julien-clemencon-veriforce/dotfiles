@@ -30,6 +30,12 @@ return {
             end
           end
         end
+        -- floats use c.bg (#fafafa); make them match the white terminal background
+        for _, group in pairs(hl) do
+          if type(group) == "table" and group.bg == c.bg then
+            group.bg = "#ffffff"
+          end
+        end
         hl.PmenuSel = { bg = c.selection }
         hl.PmenuMatchSel = { bg = c.selection, fg = c.blue }
       end,
