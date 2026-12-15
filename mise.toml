@@ -40,6 +40,9 @@ source ~/.config/zsh/herdr.zsh
 "~/.config/mise" = { source = "config/mise" }
 "~/.config/nvim" = { source = "config/nvim" }
 "~/.config/ghostty" = { source = "config/ghostty" }
+"~/.config/btop/themes/lupine.theme" = { source = "config/btop/themes/lupine.theme" }
+# btop rewrites its config; own only the theme settings, preserving its other options.
+"~/.config/btop/btop.conf/theme" = { source = "config/btop/theme.conf", merge = true, format = "ini" }
 "~/.config/git" = { source = "config/git" }
 "~/.config/opencode" = { source = "config/opencode" }
 "~/.config/starship.toml" = { source = "config/starship.toml" }
