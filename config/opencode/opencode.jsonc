@@ -4,10 +4,10 @@
     "TESTING.md"
   ],
   "permissions": [
-    { "action": "shell", "resource": "git push *", "effect": "deny" },
-    { "action": "shell", "resource": "git reset *", "effect": "deny" },
-    { "action": "shell", "resource": "git restore *", "effect": "deny" },
-    { "action": "shell", "resource": "git rebase *", "effect": "deny" },
-    { "action": "shell", "resource": "git tag *", "effect": "deny" }
+    {
+      "action": "shell",
+      "resource": "git push *",
+      "effect": "deny"
+    },
   ]
 }
